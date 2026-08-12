@@ -1,0 +1,211 @@
+<section id="proyectos" class="bg-dark text-white border-top border-secondary border-opacity-25 py-5">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold display-5">{{ langService.t().projects.titulo }} <span class="text-primary">{{
+                    langService.t().projects.tituloHighlight }}</span></h2>
+            <div class="mx-auto bg-primary rounded" style="height: 3px; width: 60px;"></div>
+        </div>
+
+        <div class="row g-4">
+
+<!-- proyecto ciencias basicas -->
+            <div class="col-12">
+                <div class="card bg-secondary bg-opacity-10 border-primary border-opacity-25 text-white p-4 p-md-5">
+                    <div class="row align-items-center gy-4">
+
+                        <div class="col-lg-7">
+                            <span
+                                class="badge bg-primary bg-opacity-25 text-primary border border-primary border-opacity-50 mb-2">
+                                {{ langService.t().projects.badgeInst }}
+                            </span>
+                            <h3 class="h3 text-primary mb-3">{{ langService.t().projects.proyectosList.asesorias.titulo
+                                }}</h3>
+
+                            <p class="text-secondary lead fs-6">
+                                {{ langService.t().projects.proyectosList.asesorias.descripcion }}
+                            </p>
+
+                            <div class="mb-4">
+                                <h4 class="h6 text-white fw-bold mb-2">
+                                    <i class="bi bi-layers-fill text-primary me-2"></i>{{
+                                    langService.t().projects.modulos }}
+                                </h4>
+                                <ul class="text-secondary small mb-0 ps-3">
+                                    <li class="mb-1"><strong>{{
+                                            langService.t().projects.proyectosList.asesorias.mod1Titulo }}</strong> {{
+                                        langService.t().projects.proyectosList.asesorias.mod1Desc }}</li>
+                                    <li class="mb-1"><strong>{{
+                                            langService.t().projects.proyectosList.asesorias.mod2Titulo }}</strong> {{
+                                        langService.t().projects.proyectosList.asesorias.mod2Desc }}</li>
+                                    <li class="mb-1"><strong>{{
+                                            langService.t().projects.proyectosList.asesorias.mod3Titulo }}</strong> {{
+                                        langService.t().projects.proyectosList.asesorias.mod3Desc }}</li>
+                                </ul>
+                            </div>
+
+                            <div class="d-flex flex-wrap gap-2 mb-4">
+                                <span class="badge bg-dark border border-secondary text-light">Java</span>
+                                <span class="badge bg-dark border border-secondary text-light">Spring Boot</span>
+                                <span class="badge bg-dark border border-secondary text-light">JSP / HTML5</span>
+                                <span class="badge bg-dark border border-secondary text-light">Bootstrap</span>
+                                <span class="badge bg-dark border border-secondary text-light">Oracle DB</span>
+                                <span class="badge bg-dark border border-secondary text-light">GlassFish</span>
+                                <span class="badge bg-dark border border-secondary text-light">JasperReports</span>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-5">
+                            <div class="bg-dark p-3 rounded border border-secondary border-opacity-25">
+
+                                <div id="carouselInstitucional" class="carousel slide mb-3 rounded overflow-hidden"
+                                    data-bs-ride="carousel">
+                                    <div class="carousel-inner">
+                                        <div *ngFor="let foto of fotosAsesorias; let i = index" [class.active]="i === 0"
+                                            class="carousel-item bg-secondary bg-opacity-25 ratio ratio-16x9 cursor-pointer"
+                                            data-bs-toggle="modal" data-bs-target="#modalImagenVisor"
+                                            (click)="abrirModal(rutaAsesorias + foto)">
+                                            <img [src]="rutaAsesorias + foto" class="d-block w-100 object-fit-cover"
+                                                [alt]="foto" (error)="mudarImagen($event, foto)">
+                                        </div>
+                                    </div>
+                                    <button class="carousel-control-prev" type="button"
+                                        data-bs-target="#carouselInstitucional" data-bs-slide="prev">
+                                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                        <span class="visually-hidden">{{ langService.t().projects.anterior }}</span>
+                                    </button>
+                                    <button class="carousel-control-next" type="button"
+                                        data-bs-target="#carouselInstitucional" data-bs-slide="next">
+                                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                        <span class="visually-hidden">{{ langService.t().projects.siguiente }}</span>
+                                    </button>
+                                </div>
+
+                                <div
+                                    class="ratio ratio-16x9 rounded overflow-hidden border border-secondary border-opacity-25">
+                                    <iframe width="560" height="315"
+                                        src="https://www.youtube.com/embed/6jWM0-QLFSM?si=mFGKoCOoYQKT9vZy"
+                                        title="YouTube video player" frameborder="0"
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+<!-- proyecto de inventario -->
+            <div class="col-12">
+                <div class="card bg-secondary bg-opacity-10 border-primary border-opacity-25 text-white p-4 p-md-5">
+                    <div class="row align-items-center gy-4">
+
+                        <div class="col-lg-7">
+                            <span
+                                class="badge bg-info bg-opacity-25 text-info border border-info border-opacity-50 mb-2">
+                                {{ langService.t().projects.badgePersonal }}
+                            </span>
+                            <h3 class="h3 text-info mb-3">{{ langService.t().projects.proyectosList.inventario.titulo }}
+                            </h3>
+
+                            <p class="text-secondary lead fs-6">
+                                {{ langService.t().projects.proyectosList.inventario.descripcion }}
+                            </p>
+
+                            <div class="mb-4">
+                                <h4 class="h6 text-white fw-bold mb-2">
+                                    <i class="bi bi-cpu-fill text-info me-2"></i>{{
+                                    langService.t().projects.caracteristicas }}
+                                </h4>
+                                <ul class="text-secondary small mb-0 ps-3">
+                                    <li class="mb-1"><strong>{{
+                                            langService.t().projects.proyectosList.inventario.mod1Titulo }}</strong> {{
+                                        langService.t().projects.proyectosList.inventario.mod1Desc }}</li>
+                                    <li class="mb-1"><strong>{{
+                                            langService.t().projects.proyectosList.inventario.mod2Titulo }}</strong> {{
+                                        langService.t().projects.proyectosList.inventario.mod2Desc }}</li>
+                                </ul>
+                            </div>
+
+                            <div class="d-flex flex-wrap gap-2 mb-4">
+                                <span class="badge bg-dark border border-secondary text-light">Java</span>
+                                <span class="badge bg-dark border border-secondary text-light">Spring Boot</span>
+                                <span class="badge bg-dark border border-secondary text-light">Spring Data JPA</span>
+                                <span class="badge bg-dark border border-secondary text-light">Angular</span>
+                                <span class="badge bg-dark border border-secondary text-light">TypeScript</span>
+                                <span class="badge bg-dark border border-secondary text-light">Bootstrap</span>
+                            </div>
+
+                            <div class="d-flex flex-wrap gap-2">
+                                <a href="https://github.com/JIsaacMG/inventario-backend" target="_blank"
+                                    class="btn btn-outline-primary">
+                                    <i class="bi bi-github me-2"></i>{{ langService.t().projects.repoBackend }}
+                                </a>
+                                <a href="https://github.com/JIsaacMG/inventario-frontend" target="_blank"
+                                    class="btn btn-outline-info">
+                                    <i class="bi bi-github me-2"></i>{{ langService.t().projects.repoFrontend }}
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-5">
+                            <div class="bg-dark p-3 rounded border border-secondary border-opacity-25">
+                                <div id="carouselInventarios" class="carousel slide mb-3 rounded overflow-hidden"
+                                    data-bs-ride="carousel">
+                                    <div class="carousel-inner">
+                                        <div *ngFor="let foto of fotosInventario; let i = index"
+                                            [class.active]="i === 0"
+                                            class="carousel-item bg-secondary bg-opacity-25 ratio ratio-16x9 cursor-pointer"
+                                            data-bs-toggle="modal" data-bs-target="#modalImagenVisor"
+                                            (click)="abrirModal(rutaInventario + foto)">
+                                            <img [src]="rutaInventario + foto" class="d-block w-100 object-fit-cover"
+                                                [alt]="foto" (error)="mudarImagen($event, foto)">
+                                        </div>
+                                    </div>
+                                    <button class="carousel-control-prev" type="button"
+                                        data-bs-target="#carouselInventarios" data-bs-slide="prev">
+                                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                        <span class="visually-hidden">{{ langService.t().projects.anterior }}</span>
+                                    </button>
+                                    <button class="carousel-control-next" type="button"
+                                        data-bs-target="#carouselInventarios" data-bs-slide="next">
+                                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                        <span class="visually-hidden">{{ langService.t().projects.siguiente }}</span>
+                                    </button>
+                                </div>
+
+                                <div
+                                    class="ratio ratio-16x9 rounded overflow-hidden border border-secondary border-opacity-25">
+                                    <iframe width="560" height="315"
+                                        src="https://www.youtube.com/embed/UjOujNx0oSQ?si=VgdYaOq1Uw082F72"
+                                        title="YouTube video player" frameborder="0"
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<div class="modal fade" id="modalImagenVisor" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-xl">
+        <div class="modal-content bg-dark border-secondary">
+            <div class="modal-header border-secondary">
+                <h5 class="modal-title text-primary">{{ langService.t().projects.vistaAmpliada }}</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                    aria-label="Close"></button>
+            </div>
+            <div class="modal-body text-center p-0">
+                <img [src]="imagenModal" class="img-fluid rounded" alt="Vista Ampliada"
+                    (error)="mudarImagen($event, 'Vista Ampliada')">
+            </div>
+        </div>
+    </div>
+</div>

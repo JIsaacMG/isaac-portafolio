@@ -1,0 +1,66 @@
+<section id="sobre-mi" class="bg-dark text-white border-top border-secondary border-opacity-25 py-5">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold display-5">{{ langService.t().about.titulo }} <span class="text-primary">{{
+          langService.t().about.tituloHighlight }}</span></h2>
+      <div class="mx-auto bg-primary rounded" style="height: 3px; width: 60px;"></div>
+    </div>
+
+    <div class="row gy-4">
+      <div class="col-lg-6">
+        <h3 class="h4 mb-3 text-primary">{{ langService.t().about.rol }}</h3>
+        <p class="text-secondary lead">
+          {{ langService.t().about.bioLead }}
+        </p>
+        <p class="text-secondary">
+          {{ langService.t().about.bioDetail }}
+        </p>
+
+        <ul class="list-unstyled text-secondary mt-4">
+          <li class="mb-2"><i class="bi bi-geo-alt-fill text-primary me-2"></i><strong>{{
+              langService.t().about.ubicacionLabel }}</strong> {{ langService.t().about.ubicacionValue }}</li>
+          <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i><strong>{{
+              langService.t().about.educacionLabel }}</strong> {{ langService.t().about.educacionValue }}</li>
+          <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i><strong>{{
+              langService.t().about.enfoqueLabel }}</strong> {{ langService.t().about.enfoqueValue }}</li>
+        </ul>
+      </div>
+
+      <div class="col-lg-6 d-flex flex-column gap-3">
+        <div class="card bg-secondary bg-opacity-10 border-primary border-opacity-25 text-white p-4">
+          <h4 class="h5 text-primary mb-3"><i class="bi bi-gear-fill me-2"></i>{{
+            langService.t().about.cardBuenasPracticasTitulo }}</h4>
+          <p class="text-secondary small mb-0">
+            {{ langService.t().about.cardBuenasPracticasTexto }}
+          </p>
+        </div>
+
+        <div class="card bg-secondary bg-opacity-10 border-primary border-opacity-25 text-white p-4">
+          <h4 class="h5 text-primary mb-3"><i class="bi bi-headphones me-2"></i>{{
+            langService.t().about.cardMasAllaTitulo }}</h4>
+          <p class="text-secondary small mb-3">
+            {{ langService.t().about.cardMasAllaTexto }}
+          </p>
+
+          <div class="d-flex flex-wrap gap-2">
+            <span
+              class="badge bg-primary bg-opacity-25 text-primary border border-primary border-opacity-50 fw-normal">{{
+              langService.t().about.badges.java }}</span>
+            <span
+              class="badge bg-primary bg-opacity-25 text-primary border border-primary border-opacity-50 fw-normal">{{
+              langService.t().about.badges.musica }}</span>
+            <span
+              class="badge bg-primary bg-opacity-25 text-primary border border-primary border-opacity-50 fw-normal">{{
+              langService.t().about.badges.gaming }}</span>
+            <span
+              class="badge bg-primary bg-opacity-25 text-primary border border-primary border-opacity-50 fw-normal">{{
+              langService.t().about.badges.aprendizaje }}</span>
+            <span
+              class="badge bg-primary bg-opacity-25 text-primary border border-primary border-opacity-50 fw-normal">{{
+              langService.t().about.badges.tecnologia }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,62 @@
+<section id="contacto" class="bg-dark text-white border-top border-secondary border-opacity-25 py-5">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold display-5">{{ langService.t().contact.titulo }} <span class="text-primary">{{
+          langService.t().contact.tituloHighlight }}</span></h2>
+      <div class="mx-auto bg-primary rounded" style="height: 3px; width: 60px;"></div>
+      <p class="text-secondary mt-3 fs-5">{{ langService.t().contact.subtitulo }}</p>
+    </div>
+
+    <div class="row g-4 justify-content-center mb-5">
+      <div class="col-md-4">
+        <div
+          class="card bg-secondary bg-opacity-10 border-secondary border-opacity-25 text-white text-center p-4 h-100">
+          <div class="mb-3">
+            <i class="bi bi-linkedin text-info display-5"></i>
+          </div>
+          <h3 class="h5 fw-bold">LinkedIn</h3>
+          <p class="text-secondary small mb-3">{{ langService.t().contact.linkedInSub }}</p>
+          <a href="https://www.linkedin.com/in/jorge-isaac-maldonado-gonzalez-421150315" target="_blank"
+            class="btn btn-sm btn-outline-info mt-auto">
+            <i class="bi bi-box-arrow-up-right me-1"></i> Perfil LinkedIn
+          </a>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div
+          class="card bg-secondary bg-opacity-10 border-secondary border-opacity-25 text-white text-center p-4 h-100">
+          <div class="mb-3">
+            <i class="bi bi-github text-light display-5"></i>
+          </div>
+          <h3 class="h5 fw-bold">GitHub</h3>
+          <p class="text-secondary small mb-3">{{ langService.t().contact.githubSub }}</p>
+          <a href="https://github.com/JIsaacMG" target="_blank" class="btn btn-sm btn-outline-light mt-auto">
+            <i class="bi bi-github me-1"></i> GitHub Repos
+          </a>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div
+          class="card bg-secondary bg-opacity-10 border-secondary border-opacity-25 text-white text-center p-4 h-100">
+          <div class="mb-3">
+            <i class="bi bi-envelope-at text-primary display-5"></i>
+          </div>
+          <h3 class="h5 fw-bold">Correo Electrónico</h3>
+          <p class="text-secondary small mb-3">maldonadoisaac0901@gmail.com</p>
+          <div class="d-flex gap-2 justify-content-center mt-auto">
+            <button (click)="copiarEmailToClipboard('maldonadoisaac0901@gmail.com')"
+              class="btn btn-sm btn-outline-secondary">
+              <i class="bi bi-clipboard me-1"></i> {{ copiado ? langService.t().contact.correoCopiado :
+              langService.t().contact.copiarCorreo }}
+            </button>
+            <a href="mailto:maldonadoisaac0901@gmail.com" class="btn btn-sm btn-outline-primary">
+              <i class="bi bi-send me-1"></i> {{ langService.t().contact.enviarCorreo }}
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
